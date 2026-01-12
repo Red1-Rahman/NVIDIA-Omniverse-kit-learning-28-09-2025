@@ -1,0 +1,433 @@
+[2025-07-16 10:38:01,733][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_template@1.3.0. args: ['template', 'new']
+[2025-07-16 10:39:59,347][INFO][omni.repo.kit_template.backend.template_render.render_template_file:106] Rendering template E:\Work\OmiverseKit\kit-app-template\templates\apps\kit_base_editor\kit_base_editor.kit to E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit. Context: {'application_name': 'my_company.my_editor', 'application_display_name': 'My Editor', 'version': '0.1.0', 'repo_rendered_extensions': []}
+[2025-07-16 10:42:25,361][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build@1.9.1. args: ['build']
+[2025-07-16 10:42:25,361][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target' set to 'windows-x86_64'
+[2025-07-16 10:42:25,361][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target_abi' set to 'windows-x86_64'
+[2025-07-16 10:42:25,362][INFO][omni.repo.man.utils.run_process:241] running process: powershell -Command "New-Item -ItemType Directory -Path E:/Work/OmiverseKit/kit-app-template/source/apps -ErrorAction SilentlyContinue" ; "Write-Host 'Done'"
+[2025-07-16 10:42:25,555][INFO][omni.repo.build.dependencies.pull_files:276] Skipping project file (doesn't exist): E:/Work/OmiverseKit/kit-app-template/deps/host-deps.packman.xml
+[2025-07-16 10:44:12,087][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release
+[2025-07-16 10:44:13,157][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_precache_exts@None. args: ['precache_exts', '-c', 'release']
+[2025-07-16 10:44:13,157][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit
+[2025-07-16 10:44:13,158][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 10:57:47,966][INFO][omni.repo.build.pippull.pull_pip_dependencies:388] Checking for Packman package: repo_pip_cache@4704723685b5f665c84af50ac575e8195f52fa31-v2-windows-x86_64
+[2025-07-16 10:57:47,967][INFO][omni.repo.build.pippull.pull_pip_dependencies:396] Repo build python cache disabled, pulling fresh dependencies.
+[2025-07-16 10:57:47,967][INFO][omni.repo.build.pippull.pull_using_pip_from_config:207] >>> Pulling pip packages from 'E:\Work\OmiverseKit\kit-app-template\tools\deps\pip.toml'.
+[2025-07-16 10:57:47,967][INFO][omni.repo.build.pippull.pull_using_pip_from_config:338] >>> Skipping license gathering.
+[2025-07-16 10:57:47,968][INFO][omni.repo.build.build.generate_projects:263] generating project from: E:/Work/OmiverseKit/kit-app-template/premake5.lua
+[2025-07-16 10:57:47,968][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/_build/host-deps\premake\bin\premake5.exe --file=E:/Work/OmiverseKit/kit-app-template/premake5.lua no-compile --platform-host=windows-x86_64 --scripts=E:\packman-repo\chk\repo_build\1.9.1\lua --platform-target=windows-x86_64 --linux-x86_64-cxx11-abi=True --solution-name=kit-app-template
+[2025-07-16 10:57:50,315][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_pull_extensions@1.4.0. args: ['pull_extensions', 'setup']
+[2025-07-16 10:57:50,316][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'debug'
+[2025-07-16 10:57:50,327][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'release'
+[2025-07-16 10:57:51,382][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build_number@1.84.7. args: ['build_number', '-o', 'e:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/debug/VERSION']
+[2025-07-16 10:57:51,382][INFO][omni.repo.man.nvenv.get_git_hash:350] Getting Git hash for directory e:\Work\OmiverseKit\kit-app-template
+[2025-07-16 10:57:51,383][INFO][omni.repo.man.nvenv.find_git_path:184] Searching for the location of Git
+[2025-07-16 10:57:51,409][INFO][omni.repo.man.nvenv.find_git_path:247] Git location: git
+[2025-07-16 10:57:51,409][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 10:57:51,443][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --short=8 HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 10:57:51,477][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: 216e9253
+
+	stderr: 
+[2025-07-16 10:57:51,478][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 10:57:51,508][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --abbrev-ref HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 10:57:51,542][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: main
+
+	stderr: 
+[2025-07-16 10:57:51,542][INFO][omni.repo.man.build_number.print_log:182] Build number: '107.3+main.0.216e9253.local'
+[2025-07-16 10:57:51,546][INFO][omni.repo.man.build_number.print_log:182] Written to file: 'e:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\debug\VERSION'
+[2025-07-16 10:57:52,598][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build_number@1.84.7. args: ['build_number', '-o', 'e:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release/VERSION']
+[2025-07-16 10:57:52,598][INFO][omni.repo.man.nvenv.get_git_hash:350] Getting Git hash for directory e:\Work\OmiverseKit\kit-app-template
+[2025-07-16 10:57:52,598][INFO][omni.repo.man.nvenv.find_git_path:184] Searching for the location of Git
+[2025-07-16 10:57:52,623][INFO][omni.repo.man.nvenv.find_git_path:247] Git location: git
+[2025-07-16 10:57:52,624][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 10:57:52,657][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --short=8 HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 10:57:52,692][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: 216e9253
+
+	stderr: 
+[2025-07-16 10:57:52,692][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 10:57:52,724][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --abbrev-ref HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 10:57:52,758][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: main
+
+	stderr: 
+[2025-07-16 10:57:52,758][INFO][omni.repo.man.build_number.print_log:182] Build number: '107.3+main.0.216e9253.local'
+[2025-07-16 10:57:52,761][INFO][omni.repo.man.build_number.print_log:182] Written to file: 'e:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\VERSION'
+[2025-07-16 10:57:53,976][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_create_extra_test@1.4.0. args: ['create_extra_test']
+[2025-07-16 10:57:53,976][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'release'
+[2025-07-16 10:57:54,042][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:532] Copy of 0 files took: 0.000 milliseconds.
+[2025-07-16 10:57:54,042][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:542] Creating links of 0 folders took: 0.000 milliseconds.
+[2025-07-16 10:57:54,050][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:532] Copy of 7 files took: 7.001 milliseconds.
+[2025-07-16 10:57:54,066][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:542] Creating links of 3 folders took: 15.000 milliseconds.
+[2025-07-16 10:59:03,328][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_launch@None. args: ['launch']
+[2025-07-16 11:17:56,838][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_template@1.3.0. args: ['template', 'new']
+[2025-07-16 11:18:59,309][INFO][omni.repo.kit_template.backend.templates.extension_template._process_extension_name:287] Returning configuration extension name suggestion: my_company.my_usd_explorer_setup_extension
+[2025-07-16 11:19:55,784][INFO][omni.repo.kit_template.backend.templates.extension_template._query_loop:41] Skipping extension_name due to being calculated from extension_name.
+[2025-07-16 11:20:28,730][INFO][omni.repo.kit_template.backend.templates.extension_template._query_loop:41] Skipping python_module_toplevel due to being calculated from extension_name.
+[2025-07-16 11:20:28,731][INFO][omni.repo.kit_template.backend.templates.extension_template._query_loop:41] Skipping python_module_path due to being calculated from extension_name.
+[2025-07-16 11:20:28,731][INFO][omni.repo.kit_template.backend.template_render.render_template_dir:85] Rendering template E:\Work\OmiverseKit\kit-app-template\templates\extensions\usd_explorer.setup\template to E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup. Context: {'extension_name': 'my_company.my_usd_explorer_setup', 'python_module': 'my_company.my_usd_explorer_setup', 'python_module_path': 'my_company/my_usd_explorer_setup', 'python_module_toplevel': 'my_company', 'extension_display_name': 'My USD Explorer Setup Extension', 'version': '0.1.0'}
+[2025-07-16 11:20:28,738][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file premake5.lua
+[2025-07-16 11:20:28,739][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\premake5.lua
+[2025-07-16 11:20:28,741][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\premake5.lua
+[2025-07-16 11:20:28,742][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file config\extension.toml
+[2025-07-16 11:20:28,743][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\config\extension.toml
+[2025-07-16 11:20:28,745][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\config\extension.toml
+[2025-07-16 11:20:28,749][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\BuiltInMaterials.usda
+[2025-07-16 11:20:28,751][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\BuiltInMaterials.usda
+[2025-07-16 11:20:28,789][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\BuiltInMaterials.usda
+[2025-07-16 11:20:28,791][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\icon.png
+[2025-07-16 11:20:28,792][INFO][omni.repo.kit_template.backend.template_render.generate_file:60] Copying data\icon.png to E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\icon.png without rendering. Is binary: True
+[2025-07-16 11:20:28,794][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\nvidia-omniverse-usd_explorer.ico
+[2025-07-16 11:20:28,795][INFO][omni.repo.kit_template.backend.template_render.generate_file:60] Copying data\nvidia-omniverse-usd_explorer.ico to E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\nvidia-omniverse-usd_explorer.ico without rendering. Is binary: True
+[2025-07-16 11:20:28,796][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\nvidia-omniverse-usd_explorer.png
+[2025-07-16 11:20:28,797][INFO][omni.repo.kit_template.backend.template_render.generate_file:60] Copying data\nvidia-omniverse-usd_explorer.png to E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\nvidia-omniverse-usd_explorer.png without rendering. Is binary: True
+[2025-07-16 11:20:28,799][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\nvidia-omniverse-usd_explorer_about.png
+[2025-07-16 11:20:28,800][INFO][omni.repo.kit_template.backend.template_render.generate_file:60] Copying data\nvidia-omniverse-usd_explorer_about.png to E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\nvidia-omniverse-usd_explorer_about.png without rendering. Is binary: True
+[2025-07-16 11:20:28,802][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\preview.png
+[2025-07-16 11:20:28,803][INFO][omni.repo.kit_template.backend.template_render.generate_file:60] Copying data\preview.png to E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\preview.png without rendering. Is binary: True
+[2025-07-16 11:20:28,804][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\icons\caret_s2_left_dark.svg
+[2025-07-16 11:20:28,805][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\icons\caret_s2_left_dark.svg
+[2025-07-16 11:20:28,806][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\icons\caret_s2_left_dark.svg
+[2025-07-16 11:20:28,807][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\icons\caret_s2_right_dark.svg
+[2025-07-16 11:20:28,808][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\icons\caret_s2_right_dark.svg
+[2025-07-16 11:20:28,810][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\icons\caret_s2_right_dark.svg
+[2025-07-16 11:20:28,811][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file data\icons\navOpen_dark.svg
+[2025-07-16 11:20:28,812][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\icons\navOpen_dark.svg
+[2025-07-16 11:20:28,814][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\data\icons\navOpen_dark.svg
+[2025-07-16 11:20:28,815][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file docs\CHANGELOG.md
+[2025-07-16 11:20:28,816][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\docs\CHANGELOG.md
+[2025-07-16 11:20:28,817][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\docs\CHANGELOG.md
+[2025-07-16 11:20:28,818][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file docs\README.md
+[2025-07-16 11:20:28,819][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\docs\README.md
+[2025-07-16 11:20:28,821][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\docs\README.md
+[2025-07-16 11:20:28,822][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file layouts\comment_layout.json
+[2025-07-16 11:20:28,823][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\layouts\comment_layout.json
+[2025-07-16 11:20:28,825][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\layouts\comment_layout.json
+[2025-07-16 11:20:28,827][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file layouts\default.json
+[2025-07-16 11:20:28,828][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\layouts\default.json
+[2025-07-16 11:20:28,830][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\layouts\default.json
+[2025-07-16 11:20:28,831][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file layouts\markup_editor.json
+[2025-07-16 11:20:28,832][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\layouts\markup_editor.json
+[2025-07-16 11:20:28,834][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\layouts\markup_editor.json
+[2025-07-16 11:20:28,835][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file layouts\viewport_only.json
+[2025-07-16 11:20:28,836][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\layouts\viewport_only.json
+[2025-07-16 11:20:28,839][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\layouts\viewport_only.json
+[2025-07-16 11:20:28,841][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\menubar_helper.py
+[2025-07-16 11:20:28,843][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\menubar_helper.py
+[2025-07-16 11:20:28,844][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\menubar_helper.py
+[2025-07-16 11:20:28,846][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\menu_helper.py
+[2025-07-16 11:20:28,847][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\menu_helper.py
+[2025-07-16 11:20:28,848][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\menu_helper.py
+[2025-07-16 11:20:28,849][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\navigation.py
+[2025-07-16 11:20:28,850][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\navigation.py
+[2025-07-16 11:20:28,853][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\navigation.py
+[2025-07-16 11:20:28,854][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\setup.py
+[2025-07-16 11:20:28,855][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\setup.py
+[2025-07-16 11:20:28,860][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\setup.py
+[2025-07-16 11:20:28,861][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\stage_template.py
+[2025-07-16 11:20:28,863][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\stage_template.py
+[2025-07-16 11:20:28,865][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\stage_template.py
+[2025-07-16 11:20:28,866][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\ui_state_manager.py
+[2025-07-16 11:20:28,868][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\ui_state_manager.py
+[2025-07-16 11:20:28,870][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\ui_state_manager.py
+[2025-07-16 11:20:28,871][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\__init__.py
+[2025-07-16 11:20:28,872][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\__init__.py
+[2025-07-16 11:20:28,874][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\__init__.py
+[2025-07-16 11:20:28,875][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\tests\test.py
+[2025-07-16 11:20:28,876][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\test.py
+[2025-07-16 11:20:28,878][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\test.py
+[2025-07-16 11:20:28,880][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\tests\test_app_startup.py
+[2025-07-16 11:20:28,881][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\test_app_startup.py
+[2025-07-16 11:20:28,883][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\test_app_startup.py
+[2025-07-16 11:20:28,884][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\tests\test_extensions.py
+[2025-07-16 11:20:28,885][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\test_extensions.py
+[2025-07-16 11:20:28,886][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\test_extensions.py
+[2025-07-16 11:20:28,888][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\tests\test_state_manager.py
+[2025-07-16 11:20:28,889][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\test_state_manager.py
+[2025-07-16 11:20:28,891][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\test_state_manager.py
+[2025-07-16 11:20:28,892][INFO][omni.repo.kit_template.backend.template_render.generate_file:41] Processing file {{python_module_path}}\tests\__init__.py
+[2025-07-16 11:20:28,893][INFO][omni.repo.kit_template.backend.template_render.generate_file:63] Rendering a file at E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\__init__.py
+[2025-07-16 11:20:28,894][INFO][omni.repo.kit_template.backend.template_render.generate_file:76] Writing contents to file E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\my_company/my_usd_explorer_setup\tests\__init__.py
+[2025-07-16 11:20:28,896][INFO][omni.repo.kit_template.backend.template_render.render_template_file:106] Rendering template E:\Work\OmiverseKit\kit-app-template\templates\apps\usd_explorer\omni.usd_explorer.kit to E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit. Context: {'setup_extension_name': 'my_company.my_usd_explorer_setup', 'application_name': 'my_company.my_usd_explorer', 'application_display_name': 'My USD Explorer', 'version': '0.1.0', 'repo_rendered_extensions': ['my_company.my_usd_explorer_setup']}
+[2025-07-16 11:27:53,831][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build@1.9.1. args: ['build']
+[2025-07-16 11:27:53,831][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target' set to 'windows-x86_64'
+[2025-07-16 11:27:53,831][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target_abi' set to 'windows-x86_64'
+[2025-07-16 11:27:53,832][INFO][omni.repo.man.utils.run_process:241] running process: powershell -Command "New-Item -ItemType Directory -Path E:/Work/OmiverseKit/kit-app-template/source/apps -ErrorAction SilentlyContinue" ; "Write-Host 'Done'"
+[2025-07-16 11:27:54,047][INFO][omni.repo.build.dependencies.pull_files:276] Skipping project file (doesn't exist): E:/Work/OmiverseKit/kit-app-template/deps/host-deps.packman.xml
+[2025-07-16 11:27:54,057][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release
+[2025-07-16 11:27:55,133][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_precache_exts@None. args: ['precache_exts', '-c', 'release']
+[2025-07-16 11:27:55,146][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit
+[2025-07-16 11:27:55,147][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 11:27:55,479][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit
+[2025-07-16 11:27:55,480][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 11:35:31,137][INFO][omni.repo.build.pippull.pull_pip_dependencies:358] Skip pip pull of because is most recent config (['E:/Work/OmiverseKit/kit-app-template/tools/deps/pip.toml']) is older than 'E:/Work/OmiverseKit/kit-app-template/_build\.lastpippull'.
+[2025-07-16 11:35:31,137][INFO][omni.repo.build.build.generate_projects:263] generating project from: E:/Work/OmiverseKit/kit-app-template/premake5.lua
+[2025-07-16 11:35:31,137][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/_build/host-deps\premake\bin\premake5.exe --file=E:/Work/OmiverseKit/kit-app-template/premake5.lua no-compile --platform-host=windows-x86_64 --scripts=E:\packman-repo\chk\repo_build\1.9.1\lua --platform-target=windows-x86_64 --linux-x86_64-cxx11-abi=True --solution-name=kit-app-template
+[2025-07-16 11:35:32,309][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_pull_extensions@1.4.0. args: ['pull_extensions', 'setup']
+[2025-07-16 11:35:32,310][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'debug'
+[2025-07-16 11:35:32,325][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'release'
+[2025-07-16 11:35:33,560][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build_number@1.84.7. args: ['build_number', '-o', 'e:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/debug/VERSION']
+[2025-07-16 11:35:33,560][INFO][omni.repo.man.nvenv.get_git_hash:350] Getting Git hash for directory e:\Work\OmiverseKit\kit-app-template
+[2025-07-16 11:35:33,560][INFO][omni.repo.man.nvenv.find_git_path:184] Searching for the location of Git
+[2025-07-16 11:35:33,587][INFO][omni.repo.man.nvenv.find_git_path:247] Git location: git
+[2025-07-16 11:35:33,588][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 11:35:33,625][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --short=8 HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 11:35:33,663][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: 216e9253
+
+	stderr: 
+[2025-07-16 11:35:33,664][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 11:35:33,699][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --abbrev-ref HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 11:35:33,736][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: main
+
+	stderr: 
+[2025-07-16 11:35:33,737][INFO][omni.repo.man.build_number.print_log:182] Build number: '107.3+main.0.216e9253.local'
+[2025-07-16 11:35:33,740][INFO][omni.repo.man.build_number.print_log:182] Written to file: 'e:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\debug\VERSION'
+[2025-07-16 11:35:34,836][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build_number@1.84.7. args: ['build_number', '-o', 'e:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release/VERSION']
+[2025-07-16 11:35:34,836][INFO][omni.repo.man.nvenv.get_git_hash:350] Getting Git hash for directory e:\Work\OmiverseKit\kit-app-template
+[2025-07-16 11:35:34,836][INFO][omni.repo.man.nvenv.find_git_path:184] Searching for the location of Git
+[2025-07-16 11:35:34,861][INFO][omni.repo.man.nvenv.find_git_path:247] Git location: git
+[2025-07-16 11:35:34,861][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 11:35:34,896][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --short=8 HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 11:35:34,932][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: 216e9253
+
+	stderr: 
+[2025-07-16 11:35:34,932][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 11:35:34,965][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --abbrev-ref HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 11:35:35,001][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: main
+
+	stderr: 
+[2025-07-16 11:35:35,001][INFO][omni.repo.man.build_number.print_log:182] Build number: '107.3+main.0.216e9253.local'
+[2025-07-16 11:35:35,005][INFO][omni.repo.man.build_number.print_log:182] Written to file: 'e:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\VERSION'
+[2025-07-16 11:35:36,126][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_create_extra_test@1.4.0. args: ['create_extra_test']
+[2025-07-16 11:35:36,126][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'release'
+[2025-07-16 11:35:36,218][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:532] Copy of 0 files took: 0.000 milliseconds.
+[2025-07-16 11:35:36,219][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:542] Creating links of 0 folders took: 1.000 milliseconds.
+[2025-07-16 11:35:36,229][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:532] Copy of 8 files took: 10.004 milliseconds.
+[2025-07-16 11:35:36,252][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:542] Creating links of 9 folders took: 22.998 milliseconds.
+[2025-07-16 11:36:24,370][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_launch@None. args: ['launch']
+[2025-07-16 11:58:52,734][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build@1.9.1. args: ['build']
+[2025-07-16 11:58:52,735][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target' set to 'windows-x86_64'
+[2025-07-16 11:58:52,735][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target_abi' set to 'windows-x86_64'
+[2025-07-16 11:58:52,735][INFO][omni.repo.man.utils.run_process:241] running process: powershell -Command "New-Item -ItemType Directory -Path E:/Work/OmiverseKit/kit-app-template/source/apps -ErrorAction SilentlyContinue" ; "Write-Host 'Done'"
+[2025-07-16 11:58:53,168][INFO][omni.repo.build.dependencies.pull_files:276] Skipping project file (doesn't exist): E:/Work/OmiverseKit/kit-app-template/deps/host-deps.packman.xml
+[2025-07-16 11:58:53,206][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release
+[2025-07-16 11:58:54,185][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_precache_exts@None. args: ['precache_exts', '-c', 'release']
+[2025-07-16 11:58:54,201][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit
+[2025-07-16 11:58:54,202][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 11:58:56,564][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit
+[2025-07-16 11:58:56,564][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 11:58:56,644][ERROR][omni.repo.man.utils.run_process:264] error running: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1, code: 1, message: ""
+[2025-07-16 11:58:56,653][ERROR][omni.repo.man.exceptions_utils.print_log:182] SystemExit exception stack trace dumped to logfile E:/Work/OmiverseKit/kit-app-template/_repo/repo.log. Stacks dumped to console via `--verbose` or `--tracebacks`. 
+SystemExit: 1
+[2025-07-16 11:58:56,654][ERROR][omni.repo.emit_stack_to_logfile:156] SystemExit encountered while running repo_precache_exts via ['E:\\Work\\OmiverseKit\\kit-app-template\\tools\\repoman\\repoman.py', 'precache_exts', '-c', 'release']:
+Traceback (most recent call last):
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 138, in run
+    options.func(options)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 90, in <lambda>
+    func=lambda args, func=func, config=self.merged_tool_config: func(args, config),
+  File "E:/packman-repo/chk/kit-kernel/107.3.0+feature.199947.b0a86421.gl.windows-x86_64.release/dev/tools/repoman/precache_exts.py", line 481, in run_repo_tool
+    run(tool_config, options, repo_folders["root"], platform_host)
+  File "E:/packman-repo/chk/kit-kernel/107.3.0+feature.199947.b0a86421.gl.windows-x86_64.release/dev/tools/repoman/precache_exts.py", line 434, in run
+    sys.exit(returncode)
+SystemExit: 1
+[2025-07-16 11:58:56,735][ERROR][omni.repo.man.utils.run_process:264] error running: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release, code: 1, message: ""
+[2025-07-16 11:58:56,738][WARNING][omni.repo.man.version.get_tool_version:312] Retrieving repo_build version via VERSION file.
+[2025-07-16 11:58:56,739][ERROR][omni.repo.man.exceptions_utils.print_log:182] SystemExit exception stack trace dumped to logfile E:/Work/OmiverseKit/kit-app-template/_repo/repo.log. Stacks dumped to console via `--verbose` or `--tracebacks`. 
+SystemExit: 1
+[2025-07-16 11:58:56,741][ERROR][omni.repo.emit_stack_to_logfile:156] SystemExit encountered while running repo_build via ['E:\\Work\\OmiverseKit\\kit-app-template\\tools\\repoman\\repoman.py', 'build']:
+Traceback (most recent call last):
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 138, in run
+    options.func(options)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 90, in <lambda>
+    func=lambda args, func=func, config=self.merged_tool_config: func(args, config),
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\main.py", line 1558, in run_repo_tool
+    run_build(options, repo_folders, None, config)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\main.py", line 1106, in run_build
+    process_after_pull_commands(
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\dependencies.py", line 365, in process_after_pull_commands
+    run_command(command, repo_folders, platform_target, config, extra_tokens, print_name="After Pull Commands")
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\utils.py", line 17, in run_command
+    run_process(command, exit_on_error=True)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\utils.py", line 266, in run_process
+    sys.exit(returncode)
+SystemExit: 1
+[2025-07-16 12:00:40,832][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build@1.9.1. args: ['build']
+[2025-07-16 12:00:40,832][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target' set to 'windows-x86_64'
+[2025-07-16 12:00:40,832][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target_abi' set to 'windows-x86_64'
+[2025-07-16 12:00:40,833][INFO][omni.repo.man.utils.run_process:241] running process: powershell -Command "New-Item -ItemType Directory -Path E:/Work/OmiverseKit/kit-app-template/source/apps -ErrorAction SilentlyContinue" ; "Write-Host 'Done'"
+[2025-07-16 12:00:41,026][INFO][omni.repo.build.dependencies.pull_files:276] Skipping project file (doesn't exist): E:/Work/OmiverseKit/kit-app-template/deps/host-deps.packman.xml
+[2025-07-16 12:00:41,034][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release
+[2025-07-16 12:00:41,995][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_precache_exts@None. args: ['precache_exts', '-c', 'release']
+[2025-07-16 12:00:41,997][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit
+[2025-07-16 12:00:41,998][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 12:00:42,246][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit
+[2025-07-16 12:00:42,247][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 12:00:42,319][ERROR][omni.repo.man.utils.run_process:264] error running: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1, code: 1, message: ""
+[2025-07-16 12:00:42,328][ERROR][omni.repo.man.exceptions_utils.print_log:182] SystemExit exception stack trace dumped to logfile E:/Work/OmiverseKit/kit-app-template/_repo/repo.log. Stacks dumped to console via `--verbose` or `--tracebacks`. 
+SystemExit: 1
+[2025-07-16 12:00:42,329][ERROR][omni.repo.emit_stack_to_logfile:156] SystemExit encountered while running repo_precache_exts via ['E:\\Work\\OmiverseKit\\kit-app-template\\tools\\repoman\\repoman.py', 'precache_exts', '-c', 'release']:
+Traceback (most recent call last):
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 138, in run
+    options.func(options)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 90, in <lambda>
+    func=lambda args, func=func, config=self.merged_tool_config: func(args, config),
+  File "E:/packman-repo/chk/kit-kernel/107.3.0+feature.199947.b0a86421.gl.windows-x86_64.release/dev/tools/repoman/precache_exts.py", line 481, in run_repo_tool
+    run(tool_config, options, repo_folders["root"], platform_host)
+  File "E:/packman-repo/chk/kit-kernel/107.3.0+feature.199947.b0a86421.gl.windows-x86_64.release/dev/tools/repoman/precache_exts.py", line 434, in run
+    sys.exit(returncode)
+SystemExit: 1
+[2025-07-16 12:00:42,380][ERROR][omni.repo.man.utils.run_process:264] error running: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release, code: 1, message: ""
+[2025-07-16 12:00:42,384][WARNING][omni.repo.man.version.get_tool_version:312] Retrieving repo_build version via VERSION file.
+[2025-07-16 12:00:42,385][ERROR][omni.repo.man.exceptions_utils.print_log:182] SystemExit exception stack trace dumped to logfile E:/Work/OmiverseKit/kit-app-template/_repo/repo.log. Stacks dumped to console via `--verbose` or `--tracebacks`. 
+SystemExit: 1
+[2025-07-16 12:00:42,387][ERROR][omni.repo.emit_stack_to_logfile:156] SystemExit encountered while running repo_build via ['E:\\Work\\OmiverseKit\\kit-app-template\\tools\\repoman\\repoman.py', 'build']:
+Traceback (most recent call last):
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 138, in run
+    options.func(options)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 90, in <lambda>
+    func=lambda args, func=func, config=self.merged_tool_config: func(args, config),
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\main.py", line 1558, in run_repo_tool
+    run_build(options, repo_folders, None, config)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\main.py", line 1106, in run_build
+    process_after_pull_commands(
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\dependencies.py", line 365, in process_after_pull_commands
+    run_command(command, repo_folders, platform_target, config, extra_tokens, print_name="After Pull Commands")
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\utils.py", line 17, in run_command
+    run_process(command, exit_on_error=True)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\utils.py", line 266, in run_process
+    sys.exit(returncode)
+SystemExit: 1
+[2025-07-16 12:01:27,859][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_template@1.3.0. args: ['template', 'new']
+[2025-07-16 12:01:37,794][INFO][omni.repo.kit_template.backend.templates.extension_template._process_extension_name:287] Returning configuration extension name suggestion: my_company.my_usd_explorer_setup_extension
+[2025-07-16 12:01:43,355][INFO][omni.repo.kit_template.backend.templates.extension_template._query_loop:41] Skipping extension_name due to being calculated from extension_name.
+[2025-07-16 12:01:45,716][INFO][omni.repo.kit_template.backend.templates.extension_template._query_loop:41] Skipping python_module_toplevel due to being calculated from extension_name.
+[2025-07-16 12:01:45,716][INFO][omni.repo.kit_template.backend.templates.extension_template._query_loop:41] Skipping python_module_path due to being calculated from extension_name.
+[2025-07-16 12:01:45,716][INFO][omni.repo.kit_template.backend.template_render.render_template_dir:85] Rendering template E:\Work\OmiverseKit\kit-app-template\templates\extensions\usd_explorer.setup\template to E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup. Context: {'extension_name': 'my_company.my_usd_explorer_setup', 'python_module': 'my_company.my_usd_explorer_setup', 'python_module_path': 'my_company/my_usd_explorer_setup', 'python_module_toplevel': 'my_company', 'extension_display_name': 'My USD Explorer Setup Extension', 'version': '0.1.0'}
+[2025-07-16 12:01:45,717][ERROR][omni.repo.kit_template.backend.template_render.render_and_create_dir:34] Tried creating directory: E:\Work\OmiverseKit\kit-app-template\source\extensions\my_company.my_usd_explorer_setup\config but it already exists. You might have reused an application or extension name.
+[2025-07-16 12:01:57,378][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build@1.9.1. args: ['build']
+[2025-07-16 12:01:57,379][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target' set to 'windows-x86_64'
+[2025-07-16 12:01:57,379][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target_abi' set to 'windows-x86_64'
+[2025-07-16 12:01:57,379][INFO][omni.repo.man.utils.run_process:241] running process: powershell -Command "New-Item -ItemType Directory -Path E:/Work/OmiverseKit/kit-app-template/source/apps -ErrorAction SilentlyContinue" ; "Write-Host 'Done'"
+[2025-07-16 12:01:57,572][INFO][omni.repo.build.dependencies.pull_files:276] Skipping project file (doesn't exist): E:/Work/OmiverseKit/kit-app-template/deps/host-deps.packman.xml
+[2025-07-16 12:01:57,582][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release
+[2025-07-16 12:01:58,533][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_precache_exts@None. args: ['precache_exts', '-c', 'release']
+[2025-07-16 12:01:58,535][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit
+[2025-07-16 12:01:58,536][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 12:01:58,775][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit
+[2025-07-16 12:01:58,776][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 12:01:58,866][ERROR][omni.repo.man.utils.run_process:264] error running: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1, code: 1, message: ""
+[2025-07-16 12:01:58,873][ERROR][omni.repo.man.exceptions_utils.print_log:182] SystemExit exception stack trace dumped to logfile E:/Work/OmiverseKit/kit-app-template/_repo/repo.log. Stacks dumped to console via `--verbose` or `--tracebacks`. 
+SystemExit: 1
+[2025-07-16 12:01:58,875][ERROR][omni.repo.emit_stack_to_logfile:156] SystemExit encountered while running repo_precache_exts via ['E:\\Work\\OmiverseKit\\kit-app-template\\tools\\repoman\\repoman.py', 'precache_exts', '-c', 'release']:
+Traceback (most recent call last):
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 138, in run
+    options.func(options)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 90, in <lambda>
+    func=lambda args, func=func, config=self.merged_tool_config: func(args, config),
+  File "E:/packman-repo/chk/kit-kernel/107.3.0+feature.199947.b0a86421.gl.windows-x86_64.release/dev/tools/repoman/precache_exts.py", line 481, in run_repo_tool
+    run(tool_config, options, repo_folders["root"], platform_host)
+  File "E:/packman-repo/chk/kit-kernel/107.3.0+feature.199947.b0a86421.gl.windows-x86_64.release/dev/tools/repoman/precache_exts.py", line 434, in run
+    sys.exit(returncode)
+SystemExit: 1
+[2025-07-16 12:01:58,922][ERROR][omni.repo.man.utils.run_process:264] error running: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release, code: 1, message: ""
+[2025-07-16 12:01:58,926][WARNING][omni.repo.man.version.get_tool_version:312] Retrieving repo_build version via VERSION file.
+[2025-07-16 12:01:58,927][ERROR][omni.repo.man.exceptions_utils.print_log:182] SystemExit exception stack trace dumped to logfile E:/Work/OmiverseKit/kit-app-template/_repo/repo.log. Stacks dumped to console via `--verbose` or `--tracebacks`. 
+SystemExit: 1
+[2025-07-16 12:01:58,928][ERROR][omni.repo.emit_stack_to_logfile:156] SystemExit encountered while running repo_build via ['E:\\Work\\OmiverseKit\\kit-app-template\\tools\\repoman\\repoman.py', 'build']:
+Traceback (most recent call last):
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 138, in run
+    options.func(options)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\entry.py", line 90, in <lambda>
+    func=lambda args, func=func, config=self.merged_tool_config: func(args, config),
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\main.py", line 1558, in run_repo_tool
+    run_build(options, repo_folders, None, config)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\main.py", line 1106, in run_build
+    process_after_pull_commands(
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\dependencies.py", line 365, in process_after_pull_commands
+    run_command(command, repo_folders, platform_target, config, extra_tokens, print_name="After Pull Commands")
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_build\omni\repo\build\utils.py", line 17, in run_command
+    run_process(command, exit_on_error=True)
+  File "E:\Work\OmiverseKit\kit-app-template\_repo\deps\repo_man\omni\repo\man\utils.py", line 266, in run_process
+    sys.exit(returncode)
+SystemExit: 1
+[2025-07-16 12:02:03,722][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_launch@None. args: ['launch']
+[2025-07-16 12:05:34,471][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build@1.9.1. args: ['build']
+[2025-07-16 12:05:34,472][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target' set to 'windows-x86_64'
+[2025-07-16 12:05:34,472][INFO][omni.repo.man.configuration.set_token:231] Token: 'platform_target_abi' set to 'windows-x86_64'
+[2025-07-16 12:05:34,472][INFO][omni.repo.man.utils.run_process:241] running process: powershell -Command "New-Item -ItemType Directory -Path E:/Work/OmiverseKit/kit-app-template/source/apps -ErrorAction SilentlyContinue" ; "Write-Host 'Done'"
+[2025-07-16 12:05:34,657][INFO][omni.repo.build.dependencies.pull_files:276] Skipping project file (doesn't exist): E:/Work/OmiverseKit/kit-app-template/deps/host-deps.packman.xml
+[2025-07-16 12:05:34,666][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/repo.bat precache_exts -c release
+[2025-07-16 12:05:35,679][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_precache_exts@None. args: ['precache_exts', '-c', 'release']
+[2025-07-16 12:05:35,681][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit
+[2025-07-16 12:05:35,682][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_editor.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 12:05:35,931][INFO][omni.repo.precache_exts.run:315] precaching app: E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit
+[2025-07-16 12:05:35,932][INFO][omni.repo.man.utils.run_process:241] running process: E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\kit\kit.exe E:\Work\OmiverseKit\kit-app-template\source\apps\my_company.my_usd_explorer.kit --allow-root --portable --ext-precache-mode --/crashreporter/gatherUserStory=0 --/app/settings/persistent=0 --/app/settings/loadUserConfig=0 --/app/extensions/generateVersionLock=1 --/app/extensions/parallelPullEnabled=1 --/app/enableStdoutOutput=1 --/app/extensions/detailedSolverExplanation=1 --/app/extensions/registryEnabled=1 --/app/extensions/mkdirExtFolders=0 --/app/extensions/registryCacheFull='E:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\extscache' --/log/flushStandardStreamOutput=1 --/exts/omni.kit.registry.nucleus/registries/0/name=\"kit/default\" --/exts/omni.kit.registry.nucleus/registries/0/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/${kit_version_major}/shared\" --/exts/omni.kit.registry.nucleus/registries/1/name=\"kit/sdk\" --/exts/omni.kit.registry.nucleus/registries/1/url=\"https://ovextensionsprod.blob.core.windows.net/exts/kit/prod/sdk/${kit_version_short}/${kit_git_hash}\" --/exts/omni.kit.registry.nucleus/registries/2/name=\"kit/community\" --/exts/omni.kit.registry.nucleus/registries/2/url=\"https://dw290v42wisod.cloudfront.net/exts/kit/community\" --/app/extensions/target/config=release --ext-folder E:\Work\OmiverseKit\kit-app-template\source\extensions --ext-folder E:\Work\OmiverseKit\kit-app-template\source\apps --portable-root E:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release --/app/extensions/generateVersionLockSkipLocalExts=1
+[2025-07-16 12:05:43,414][INFO][omni.repo.build.pippull.pull_pip_dependencies:358] Skip pip pull of because is most recent config (['E:/Work/OmiverseKit/kit-app-template/tools/deps/pip.toml']) is older than 'E:/Work/OmiverseKit/kit-app-template/_build\.lastpippull'.
+[2025-07-16 12:05:43,414][INFO][omni.repo.build.build.generate_projects:263] generating project from: E:/Work/OmiverseKit/kit-app-template/premake5.lua
+[2025-07-16 12:05:43,415][INFO][omni.repo.man.utils.run_process:241] running process: E:/Work/OmiverseKit/kit-app-template/_build/host-deps\premake\bin\premake5.exe --file=E:/Work/OmiverseKit/kit-app-template/premake5.lua no-compile --platform-host=windows-x86_64 --scripts=E:\packman-repo\chk\repo_build\1.9.1\lua --platform-target=windows-x86_64 --linux-x86_64-cxx11-abi=True --solution-name=kit-app-template
+[2025-07-16 12:05:44,657][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_pull_extensions@1.4.0. args: ['pull_extensions', 'setup']
+[2025-07-16 12:05:44,658][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'debug'
+[2025-07-16 12:05:44,667][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'release'
+[2025-07-16 12:05:45,675][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build_number@1.84.7. args: ['build_number', '-o', 'e:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/debug/VERSION']
+[2025-07-16 12:05:45,675][INFO][omni.repo.man.nvenv.get_git_hash:350] Getting Git hash for directory e:\Work\OmiverseKit\kit-app-template
+[2025-07-16 12:05:45,675][INFO][omni.repo.man.nvenv.find_git_path:184] Searching for the location of Git
+[2025-07-16 12:05:45,700][INFO][omni.repo.man.nvenv.find_git_path:247] Git location: git
+[2025-07-16 12:05:45,701][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 12:05:45,734][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --short=8 HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 12:05:45,769][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: 216e9253
+
+	stderr: 
+[2025-07-16 12:05:45,769][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 12:05:45,800][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --abbrev-ref HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 12:05:45,833][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: main
+
+	stderr: 
+[2025-07-16 12:05:45,833][INFO][omni.repo.man.build_number.print_log:182] Build number: '107.3+main.0.216e9253.local'
+[2025-07-16 12:05:45,837][INFO][omni.repo.man.build_number.print_log:182] Written to file: 'e:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\debug\VERSION'
+[2025-07-16 12:05:46,847][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_build_number@1.84.7. args: ['build_number', '-o', 'e:/Work/OmiverseKit/kit-app-template/_build/windows-x86_64/release/VERSION']
+[2025-07-16 12:05:46,847][INFO][omni.repo.man.nvenv.get_git_hash:350] Getting Git hash for directory e:\Work\OmiverseKit\kit-app-template
+[2025-07-16 12:05:46,847][INFO][omni.repo.man.nvenv.find_git_path:184] Searching for the location of Git
+[2025-07-16 12:05:46,870][INFO][omni.repo.man.nvenv.find_git_path:247] Git location: git
+[2025-07-16 12:05:46,871][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 12:05:46,904][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --short=8 HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 12:05:46,937][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: 216e9253
+
+	stderr: 
+[2025-07-16 12:05:46,938][INFO][omni.repo.man.utils.run_process_return_output:301] running process: git rev-parse --git-dir
+[2025-07-16 12:05:46,968][INFO][omni.repo.man.nvenv.execute_git:282] Calling Git with args: "rev-parse --abbrev-ref HEAD". Try: 1. cwd: 'e:\Work\OmiverseKit\kit-app-template'
+[2025-07-16 12:05:47,003][INFO][omni.repo.man.nvenv.execute_git:293] git call result:
+	return code:0
+	stdout: main
+
+	stderr: 
+[2025-07-16 12:05:47,003][INFO][omni.repo.man.build_number.print_log:182] Build number: '107.3+main.0.216e9253.local'
+[2025-07-16 12:05:47,006][INFO][omni.repo.man.build_number.print_log:182] Written to file: 'e:\Work\OmiverseKit\kit-app-template\_build\windows-x86_64\release\VERSION'
+[2025-07-16 12:05:48,035][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_kit_create_extra_test@1.4.0. args: ['create_extra_test']
+[2025-07-16 12:05:48,036][INFO][omni.repo.man.configuration.set_token:231] Token: 'config' set to 'release'
+[2025-07-16 12:05:48,142][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:532] Copy of 0 files took: 0.000 milliseconds.
+[2025-07-16 12:05:48,142][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:542] Creating links of 0 folders took: 0.000 milliseconds.
+[2025-07-16 12:05:48,144][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:532] Copy of 8 files took: 1.000 milliseconds.
+[2025-07-16 12:05:48,149][INFO][omni.repo.man.fileutils.copy_and_link_using_dict:542] Creating links of 9 folders took: 3.747 milliseconds.
+[2025-07-16 12:05:53,201][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_launch@None. args: ['launch']
+[2025-07-16 12:11:42,031][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_launch@None. args: ['launch', '-d']
+[2025-07-16 12:14:46,698][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_launch@None. args: ['launch', '-d']
+[2025-07-19 21:07:11,389][INFO][omni.repo.man.entry.run:133] Running repo tool: repo_launch@None. args: ['launch']
